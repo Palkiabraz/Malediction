@@ -115,6 +115,9 @@ function playShinySound(selectionId) {
     audioPlayer.onended = null;
     if (selectionId === activeSelection) {
       stopShinyEffect();
+      document.dispatchEvent(new CustomEvent('achievement:unlock', {
+        detail: { id: 'shiny-audio-ended' }
+      }));
     }
   };
   audioPlayer.onplay = () => {
