@@ -17,7 +17,7 @@
     justify-content: center;
     flex-wrap: wrap;
     gap: 12px;
-    width: min(420px, 100%);
+    width: min(210px, 100%);
     margin: 0 auto;
     padding: 6px 16px 4px;
     background: transparent;
@@ -35,7 +35,7 @@
 
 .generation-filter {
     position: relative;
-    width: min(420px, 100%);
+    width: min(210px, 100%);
     margin: 0 auto;
     color: #ffffff;
 }
