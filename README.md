@@ -3,5 +3,7 @@
 ### VOYAGE PARCOURU
 <ins>6 Septembre 2026 :</ins> Sortie du jeu<br>
 
+<ins>Note :</ins> L'intégralité de la programmation en JavaScript a été réalisé par Github Copilot<br>
+
 *Saurez-vous trouver le secret caché de la Malédiction ?*<br>
 *<ins>Indice :</ins> Il faut avoir beaucoup de chances ...*
